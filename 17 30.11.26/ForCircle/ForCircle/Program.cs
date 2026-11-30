@@ -39,7 +39,14 @@
                 Console.WriteLine();
             }
 
-            //Ringi Ümbermõõt ja pindala vaja välja arvutada
+            double ymbermoot = 2 * Math.PI * radius;
+            Console.WriteLine("Ringi ümbermõõt on: " + ymbermoot);
+
+            double pindala = Math.PI * (radius * radius);
+            Console.WriteLine("Ringi pindala on: " + pindala);
+            Console.ReadKey();
+
+            //Ringi Ümbermõõt ja pindala vaja välja arvutada 
         }
     }
 }
