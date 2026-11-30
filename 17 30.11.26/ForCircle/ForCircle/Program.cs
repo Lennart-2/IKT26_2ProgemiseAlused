@@ -38,6 +38,8 @@
                 }
                 Console.WriteLine();
             }
+
+            //Ringi Ümbermõõt ja pindala vaja välja arvutada
         }
     }
 }
