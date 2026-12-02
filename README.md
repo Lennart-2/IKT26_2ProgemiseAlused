@@ -1,6 +1,6 @@
-# minu-githubi-harjutus
+# M-IKT-26-2
 
 
 
-See on minu GitHubi harjutusprojekt.
+
 
