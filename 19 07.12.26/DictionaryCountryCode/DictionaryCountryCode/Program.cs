@@ -36,7 +36,7 @@
             {
                 if (country.Key == code)
                 {
-                    Console.WriteLine(country.Value);
+                    Console.WriteLine("Riik on: " + country.Value);
                 }
             }
         }
